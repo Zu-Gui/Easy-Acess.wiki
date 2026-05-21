@@ -27,6 +27,7 @@ O ponto de entrada do sistema. Apresenta uma interface de apresentação institu
     <a href="login.html" class="btn btn-login">Entrar</a>
   </div>
 </header>
+
 📝 2. Tela de Cadastro (cadastro.html)
 Formulário projetado para mitigar erros cognitivos no momento do registro. Coleta apenas os dados estritamente necessários para a conformidade com as regras de negócio e a LGPD.
 
