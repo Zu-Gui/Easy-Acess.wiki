@@ -1,5 +1,6 @@
-## 🛠️ Arquivo de Sistema
+## 🛠️ Arquivo de Sistema: `_Sidebar.md`
 
+```markdown
 ### ♿ Easy Access Wiki
 
 * **[🏠 Início (Home)](Home)**
