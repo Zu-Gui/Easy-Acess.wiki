@@ -1,9 +1,3 @@
-Com certeza! Vamos continuar a estruturação da sua **GitHub Wiki** com as páginas restantes do front-end.
-
-Estas próximas páginas documentam detalhadamente o módulo de **Serviços Sociais**, o módulo **Pedagógico (Tutoriais)** e a **Estratégia de Estilização Inclusiva (CSS)** do projeto **Easy Access**.
-
----
-
 # 📑 Página 5: `Codigo-Modulo-Servico-Social.md`
 
 ```markdown
