@@ -1,9 +1,3 @@
-Aqui está a estruturação das páginas da Wiki focadas exclusivamente no **Código-Fonte do Front-End** do projeto **Easy Access**.
-
-Estas páginas documentam a arquitetura de cada arquivo, explicando como os elementos do código implementam os requisitos práticos de acessibilidade e usabilidade para o usuário final.
-
----
-
 # 📑 Página 1: `Codigo-Autenticacao-e-Registro.md`
 
 ```markdown
