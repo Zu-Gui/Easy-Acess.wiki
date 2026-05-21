@@ -32,3 +32,57 @@ Esta página documenta a arquitetura de controle da área logada, o menu lateral
     <button onclick="abrirPagina('TelaGerenciamentoSenha.html')">ACESSAR →</button>
   </div>
 </section>
+
+⚙️ 2. Central de Controle de Acessibilidade (TelaConfiguracao.html)
+📝 Visão Geral
+Painel técnico que abriga os seletores físicos de controle de acessibilidade, permitindo que o utilizador ative ou desative modificações na interface.
+
+🎯 Requisitos Atendidos
+RNF.01 / RF.04 (Recursos de Inclusão): Chaves de controle para tamanho de fonte, alto contraste, leitura de ecrã e comandos de voz.
+
+🛠️ Destaques de Engenharia Visual
+Componentes Switch Slider: Checkboxes customizados que atuam como interruptores visuais acionando funções como toggleLeitura(this) e toggleFonte(this).
+
+💻 Código Semântico Base
+
+<div class="card-config">
+  <h3>Recursos Visuais</h3>
+  <div class="item-config">
+    <span>Alterar tamanho da fonte</span>
+    <label class="switch">
+      <input type="checkbox" checked onchange="toggleFonte(this)">
+      <span class="slider"></span>
+    </label>
+  </div>
+  <div class="item-config">
+    <span>Alto Contraste</span>
+    <label class="switch">
+      <input type="checkbox" checked onchange="toggleFonte(this)">            
+      <span class="slider"></span>
+    </label>
+  </div>
+</div>
+
+👤 3. Gerenciamento de Dados do Perfil (TelaPerfil.html)
+📝 Visão Geral
+Interface desenvolvida para exibição clara das informações cadastrais do utilizador, mitigando alterações acidentais de dados.
+
+🎯 Requisitos Atendidos
+Segurança Operacional: Blindagem temporária de inputs contra digitação por usuários leigos.
+
+🛠️ Destaques de Engenharia Visual
+Inputs Blindados com Controle Remoto: Todos os campos de texto iniciam com o atributo de sistema disabled. O controle do estado lógico é feito através do botão #btnEditar manipulado via script.
+
+💻 Código Semântico Base
+
+HTML
+<div class="campos-perfil">
+  <input type="text" id="nome" value="Maria Silva" disabled>
+  <input type="email" id="email" value="mariasilva@gmail.com" disabled>
+  <input type="text" id="cpf" value="123.456.789-00" disabled>
+</div>
+<div class="botao-editar">
+  <button id="btnEditar" onclick="editarPerfil()">
+    <i class="fa-solid fa-pen"></i> EDITAR
+  </button>
+</div>
