@@ -1,9 +1,3 @@
-### ♿ Easy Access Wiki
-
-* **[🏠 Início (Home)](Home)**
-
----
-
 ### 📋 Governança e Escopo
 * **[📊 Gestão, Prazos e Custos](Gestao‐Cronograma‐Custos)**
 * **[🔒 Qualidade, Segurança e WCAG](Qualidade‐Seguranca‐Acessibilidade)**
