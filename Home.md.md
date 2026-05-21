@@ -1,34 +1,3 @@
-🗂️ Índice Unificado da GitHub Wiki (Numeração Corrigida)
-📋 Parte 1: Governança, Escopo e Planejamento
-Página 1: Home.md (Visão Geral, Escopo da EAP e Linha de Base dos Marcos)
-
-Página 2: Gestao-Cronograma-Custos.md (Estrutura de Equipe, Matriz RACI, Caminho Crítico e Orçamento)
-
-Página 3: Qualidade-Seguranca-Acessibilidade.md (Diretrizes WCAG/LGPD, Métricas de Aceitação e Checklist de Homologação)
-
-💻 Parte 2: Arquitetura de Código Front-End (HTML)
-Página 4: Codigo-Autenticacao-e-Registro.md (Análise técnica de index.html, cadastro.html e login.html)
-
-Página 5: Codigo-Painel-Principal-e-Acessibilidade.md (Análise técnica de TelaFuncional.html, TelaConfiguracao.html e TelaPerfil.html)
-
-Página 6: Codigo-Modulos-Operacionais.md (Análise técnica de TelaServico.html, TelaGerenciamentoSenha.html e TelaSuporte.html)
-
-Página 7: Codigo-Modulo-Servico-Social.md (Análise técnica de TelaServicoSocial.html e Modal de Agendamento)
-
-Página 8: Codigo-Modulos-Pedagogicos-Tutoriais.md (Análise técnica de TelaTutorial.html e TelaTutorialImage.html)
-
-⚙️ Parte 3: Inteligência, Estilização e Assets (JS / CSS / Mídia)
-Página 9: Codigo-Logica-Javascript.md (Deep dive nas funções do arquivo script.js, filtros DOM e máscaras)
-
-Página 10: Arquitetura-CSS-e-Estilizacao-Inclusiva.md (Regras de folha de estilo, inversão de alto contraste e Grids flexíveis)
-
-Página 11: Codigo-Integracoes-e-Links-Externos.md (Mapeamento de endpoints e segurança de navegação preservada)
-
-Página 12: Mapeamento-de-Assets-e-Imagens.md (Inventário completo e árvore de caminhos de mídias e logos)
-
-🛠️ Arquivo de Sistema (Navegação Automática)
-_Sidebar.md (Código de menu lateral que conecta todas as 12 páginas)
-
 📋 Parte 1: Governança, Escopo e Planejamento
 Página 1: Home.md
 Markdown
